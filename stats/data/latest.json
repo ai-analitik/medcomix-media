@@ -1,37 +1,37 @@
 {
- "generated_at": "2026-12-15T14:23:15+00:00",
+ "generated_at": "2026-12-16T08:47:52+00:00",
  "accounts": {
   "medcomix": {
    "api_version": "v24.0",
    "profile": {
     "username": "med.comix",
     "name": "med.comix | Savollarga tibbiy javob oling 🩺",
-    "followers_count": 49655,
+    "followers_count": 49616,
     "follows_count": 6,
     "media_count": 85
    },
    "totals_7d": {
-    "reach": 89907,
-    "views": 242786,
-    "accounts_engaged": 6919,
-    "total_interactions": 14951,
-    "likes": 4394,
-    "comments": 1785,
-    "shares": 7815,
-    "saves": 363,
-    "replies": 12,
+    "reach": 79667,
+    "views": 219331,
+    "accounts_engaged": 6229,
+    "total_interactions": 9184,
+    "likes": 4030,
+    "comments": 1570,
+    "shares": 2753,
+    "saves": 318,
+    "replies": 11,
     "profile_links_taps": 0
    },
    "totals_30d": {
-    "reach": 674151,
-    "views": 2190029,
-    "accounts_engaged": 57627,
-    "total_interactions": 98303,
-    "likes": 36419,
-    "comments": 21634,
-    "shares": 30960,
-    "saves": 3056,
-    "replies": 36,
+    "reach": 639971,
+    "views": 2038811,
+    "accounts_engaged": 53289,
+    "total_interactions": 90975,
+    "likes": 34391,
+    "comments": 18564,
+    "shares": 29711,
+    "saves": 2853,
+    "replies": 28,
     "profile_links_taps": 0
    },
    "follows_unfollows_30d": {
@@ -46,13 +46,13 @@
          "dimension_values": [
           "FOLLOWER"
          ],
-         "value": 4196
+         "value": 3978
         },
         {
          "dimension_values": [
           "NON_FOLLOWER"
          ],
-         "value": 4777
+         "value": 4705
         }
        ]
       }
@@ -60,10 +60,6 @@
     }
    },
    "follower_count_daily": [
-    {
-     "value": 303,
-     "end_time": "2026-11-17T08:00:00+0000"
-    },
     {
      "value": 166,
      "end_time": "2026-11-18T08:00:00+0000"
@@ -169,18 +165,22 @@
      "end_time": "2026-12-13T08:00:00+0000"
     },
     {
-     "value": 0,
+     "value": 85,
      "end_time": "2026-12-14T08:00:00+0000"
+    },
+    {
+     "value": 0,
+     "end_time": "2026-12-15T08:00:00+0000"
     }
    ],
    "online_followers": [
     {
      "value": {},
-     "end_time": "2026-12-14T08:00:00+0000"
+     "end_time": "2026-12-15T08:00:00+0000"
     },
     {
      "value": {},
-     "end_time": "2026-12-15T08:00:00+0000"
+     "end_time": "2026-12-16T08:00:00+0000"
     }
    ],
    "demographics": {
@@ -197,31 +197,31 @@
           "dimension_values": [
            "13-17"
           ],
-          "value": 8571
+          "value": 8554
          },
          {
           "dimension_values": [
            "18-24"
           ],
-          "value": 9276
+          "value": 9268
          },
          {
           "dimension_values": [
            "25-34"
           ],
-          "value": 14805
+          "value": 14793
          },
          {
           "dimension_values": [
            "35-44"
           ],
-          "value": 11406
+          "value": 11397
          },
          {
           "dimension_values": [
            "45-54"
           ],
-          "value": 2894
+          "value": 2891
          },
          {
           "dimension_values": [
@@ -233,7 +233,7 @@
           "dimension_values": [
            "65+"
           ],
-          "value": 1167
+          "value": 1169
          }
         ]
        }
@@ -251,19 +251,19 @@
           "dimension_values": [
            "F"
           ],
-          "value": 5612
+          "value": 5616
          },
          {
           "dimension_values": [
            "M"
           ],
-          "value": 9485
+          "value": 9472
          },
          {
           "dimension_values": [
            "U"
           ],
-          "value": 34622
+          "value": 34584
          }
         ]
        }
@@ -281,121 +281,121 @@
           "dimension_values": [
            "Yangiyul, Tashkent Region"
           ],
-          "value": 559
+          "value": 555
+         },
+         {
+          "dimension_values": [
+           "Bishkek, Bishkek"
+          ],
+          "value": 269
          },
          {
           "dimension_values": [
            "Navoi, Navoiy Region"
           ],
-          "value": 763
+          "value": 760
          },
          {
           "dimension_values": [
            "Khiva, Xorazm Region"
           ],
-          "value": 430
+          "value": 424
          },
          {
           "dimension_values": [
            "Boysun, Surxondaryo Region"
           ],
-          "value": 547
+          "value": 554
          },
          {
           "dimension_values": [
            "Shakhrisabz, Qashqadaryo Region"
           ],
-          "value": 367
+          "value": 373
          },
          {
           "dimension_values": [
            "Suzak, Osh Region"
           ],
-          "value": 275
+          "value": 274
          },
          {
           "dimension_values": [
            "Urtaaul, Tashkent Region"
           ],
-          "value": 693
+          "value": 691
          },
          {
           "dimension_values": [
            "Chirakchya, Qashqadaryo Region"
           ],
-          "value": 506
-         },
-         {
-          "dimension_values": [
-           "Asaka, Andijan Region"
-          ],
-          "value": 275
+          "value": 491
          },
          {
           "dimension_values": [
            "Moscow, Moscow"
           ],
-          "value": 549
+          "value": 531
          },
          {
           "dimension_values": [
            "Kattakurgan, Samarqand Region"
           ],
-          "value": 595
+          "value": 631
          },
          {
           "dimension_values": [
            "Andijan, Andijan Region"
           ],
-          "value": 1421
+          "value": 1445
          },
          {
           "dimension_values": [
            "Samarkand, Samarqand Region"
           ],
-          "value": 1806
+          "value": 1791
          },
          {
           "dimension_values": [
            "Shaartuz, Khatlon Region"
           ],
-          "value": 485
+          "value": 465
          },
          {
           "dimension_values": [
            "Nukus, Karakalpakstan"
           ],
-          "value": 1109
+          "value": 1119
          },
          {
           "dimension_values": [
            "Namangan, Namangan Region"
           ],
-          "value": 1513
+          "value": 1550
          },
          {
           "dimension_values": [
            "Rishton, Fergana Region"
           ],
-          "value": 794
+          "value": 805
          },
          {
           "dimension_values": [
            "Margilan, Fergana Region"
           ],
-          "value": 1682
+          "value": 1624
          },
          {
           "dimension_values": [
            "Kokan, Fergana Region"
           ],
-          "value": 8642
+          "value": 8430
          },
          {
           "dimension_values": [
            "Aktash, Samarqand Region"
           ],
-          "value": 448
+          "value": 450
          },
          {
           "dimension_values": [
@@ -407,145 +407,145 @@
           "dimension_values": [
            "Yaypan, Fergana Region"
           ],
-          "value": 1280
+          "value": 1387
          },
          {
           "dimension_values": [
            "Guliston, Sirdaryo Region"
           ],
-          "value": 295
+          "value": 297
          },
          {
           "dimension_values": [
            "Bukhara, Bukhara Region"
           ],
-          "value": 2709
+          "value": 2708
          },
          {
           "dimension_values": [
            "Gurlan, Xorazm Region"
           ],
-          "value": 383
+          "value": 386
          },
          {
           "dimension_values": [
            "Soldatskiy, Tashkent Region"
           ],
-          "value": 467
+          "value": 468
          },
          {
           "dimension_values": [
            "Zomin, Jizzakh Region"
           ],
-          "value": 1101
+          "value": 1127
          },
          {
           "dimension_values": [
            "Osh, Osh Region"
           ],
-          "value": 972
+          "value": 964
          },
          {
           "dimension_values": [
            "Chust, Namangan Region"
           ],
-          "value": 459
+          "value": 449
          },
          {
           "dimension_values": [
            "Pop, Namangan Region"
           ],
-          "value": 517
+          "value": 504
          },
          {
           "dimension_values": [
            "Maymanak, Qashqadaryo Region"
           ],
-          "value": 637
+          "value": 671
          },
          {
           "dimension_values": [
            "Loyish, Samarqand Region"
           ],
-          "value": 640
+          "value": 643
          },
          {
           "dimension_values": [
            "Kurgan-Tyube, Khatlon Region"
           ],
-          "value": 337
+          "value": 376
          },
          {
           "dimension_values": [
            "Fergana, Fergana Region"
           ],
-          "value": 372
+          "value": 393
          },
          {
           "dimension_values": [
            "Turtkul, Karakalpakstan"
           ],
-          "value": 1251
+          "value": 1252
          },
          {
           "dimension_values": [
            "Romitan, Bukhara Region"
           ],
-          "value": 445
+          "value": 417
          },
          {
           "dimension_values": [
            "Kosonsoy, Namangan Region"
           ],
-          "value": 282
+          "value": 318
          },
          {
           "dimension_values": [
            "Salar, Tashkent Region"
           ],
-          "value": 966
+          "value": 991
          },
          {
           "dimension_values": [
            "Hamza, Fergana Region"
           ],
-          "value": 619
+          "value": 562
          },
          {
           "dimension_values": [
            "Istaravshan, Sughd Region"
           ],
-          "value": 394
+          "value": 419
          },
          {
           "dimension_values": [
            "Qarshi, Qashqadaryo Region"
           ],
-          "value": 769
+          "value": 759
          },
          {
           "dimension_values": [
            "Urgench, Xorazm Region"
           ],
-          "value": 1134
+          "value": 1133
          },
          {
           "dimension_values": [
            "Kyrgyz-Chek, Osh Region"
           ],
-          "value": 403
+          "value": 401
          },
          {
           "dimension_values": [
            "Jizzakh, Jizzakh Region"
           ],
-          "value": 943
+          "value": 942
          },
          {
           "dimension_values": [
            "Urgut, Samarqand Region"
           ],
-          "value": 504
+          "value": 534
          }
         ]
        }
@@ -569,7 +569,7 @@
           "dimension_values": [
            "DE"
           ],
-          "value": 11
+          "value": 10
          },
          {
           "dimension_values": [
@@ -587,13 +587,13 @@
           "dimension_values": [
            "RU"
           ],
-          "value": 2039
+          "value": 2025
          },
          {
           "dimension_values": [
            "BG"
           ],
-          "value": 5
+          "value": 4
          },
          {
           "dimension_values": [
@@ -627,12 +627,6 @@
          },
          {
           "dimension_values": [
-           "FR"
-          ],
-          "value": 1
-         },
-         {
-          "dimension_values": [
            "UA"
           ],
           "value": 3
@@ -647,7 +641,7 @@
           "dimension_values": [
            "SA"
           ],
-          "value": 9
+          "value": 8
          },
          {
           "dimension_values": [
@@ -659,7 +653,7 @@
           "dimension_values": [
            "BY"
           ],
-          "value": 6
+          "value": 7
          },
          {
           "dimension_values": [
@@ -677,7 +671,7 @@
           "dimension_values": [
            "KG"
           ],
-          "value": 3106
+          "value": 3098
          },
          {
           "dimension_values": [
@@ -696,6 +690,12 @@
            "US"
           ],
           "value": 34
+         },
+         {
+          "dimension_values": [
+           "MM"
+          ],
+          "value": 1
          },
          {
           "dimension_values": [
@@ -731,7 +731,7 @@
           "dimension_values": [
            "UZ"
           ],
-          "value": 41288
+          "value": 41261
          },
          {
           "dimension_values": [
@@ -755,13 +755,7 @@
           "dimension_values": [
            "CN"
           ],
-          "value": 9
-         },
-         {
-          "dimension_values": [
-           "AM"
-          ],
-          "value": 1
+          "value": 8
          },
          {
           "dimension_values": [
@@ -771,15 +765,15 @@
          },
          {
           "dimension_values": [
-           "ES"
+           "KZ"
           ],
-          "value": 1
+          "value": 652
          },
          {
           "dimension_values": [
-           "KZ"
+           "ZM"
           ],
-          "value": 650
+          "value": 1
          },
          {
           "dimension_values": [
@@ -791,13 +785,19 @@
           "dimension_values": [
            "TJ"
           ],
-          "value": 2000
+          "value": 2002
          },
          {
           "dimension_values": [
            "CZ"
           ],
           "value": 5
+         },
+         {
+          "dimension_values": [
+           "VN"
+          ],
+          "value": 1
          },
          {
           "dimension_values": [
@@ -827,7 +827,7 @@
           "dimension_values": [
            "TR"
           ],
-          "value": 188
+          "value": 187
          }
         ]
        }
@@ -1492,21 +1492,21 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DgaRqtygO9K/",
      "posted_at": "2026-12-01T15:16:05+0000",
-     "age_h": 335.1,
+     "age_h": 353.5,
      "caption": "Uchtadan nechtasini topdingiz? 👇",
-     "like_count": 251,
-     "comments_count": 83,
+     "like_count": 255,
+     "comments_count": 85,
      "insights": {
-      "views": 21243,
-      "reach": 15808,
-      "likes": 251,
-      "comments": 83,
+      "views": 21496,
+      "reach": 16069,
+      "likes": 255,
+      "comments": 85,
       "shares": 23,
       "saved": 13,
-      "total_interactions": 381,
-      "ig_reels_avg_watch_time": 22727,
-      "ig_reels_video_view_total_time": 378773134,
-      "reels_skip_rate": 35.7
+      "total_interactions": 387,
+      "ig_reels_avg_watch_time": 22787,
+      "ig_reels_video_view_total_time": 384854825,
+      "reels_skip_rate": 35.6
      }
     },
     {
@@ -1515,21 +1515,21 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DgaKt1DxLc7/",
      "posted_at": "2026-12-01T14:15:56+0000",
-     "age_h": 336.1,
+     "age_h": 354.5,
      "caption": "Uchtadan nechtasini topdingiz? 👇",
-     "like_count": 210,
+     "like_count": 211,
      "comments_count": 137,
      "insights": {
-      "views": 22600,
-      "reach": 16106,
-      "likes": 210,
+      "views": 22717,
+      "reach": 16283,
+      "likes": 211,
       "comments": 137,
       "shares": 23,
       "saved": 15,
-      "total_interactions": 395,
-      "ig_reels_avg_watch_time": 23689,
-      "ig_reels_video_view_total_time": 412226508,
-      "reels_skip_rate": 37.3
+      "total_interactions": 396,
+      "ig_reels_avg_watch_time": 23713,
+      "ig_reels_video_view_total_time": 414892726,
+      "reels_skip_rate": 37.2
      }
     },
     {
@@ -1538,20 +1538,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DgaD1FDKGUE/",
      "posted_at": "2026-12-01T13:13:49+0000",
-     "age_h": 337.2,
+     "age_h": 355.6,
      "caption": "Uchtadan nechtasini topdingiz? 👇",
      "like_count": 272,
      "comments_count": 138,
      "insights": {
-      "views": 34326,
-      "reach": 25247,
+      "views": 34436,
+      "reach": 25386,
       "likes": 272,
       "comments": 138,
       "shares": 70,
       "saved": 26,
       "total_interactions": 524,
-      "ig_reels_avg_watch_time": 23801,
-      "ig_reels_video_view_total_time": 645576440,
+      "ig_reels_avg_watch_time": 23790,
+      "ig_reels_video_view_total_time": 647367704,
       "reels_skip_rate": 36.6
      }
     },
@@ -1561,20 +1561,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfzvMNYDqn4/",
      "posted_at": "2026-11-16T16:02:47+0000",
-     "age_h": 694.3,
+     "age_h": 712.8,
      "caption": "Hisobingiz nechchi chiqdi?",
-     "like_count": 1681,
-     "comments_count": 833,
+     "like_count": 1682,
+     "comments_count": 835,
      "insights": {
-      "views": 122851,
-      "reach": 82576,
-      "likes": 1681,
-      "comments": 833,
-      "shares": 368,
+      "views": 123053,
+      "reach": 82647,
+      "likes": 1682,
+      "comments": 835,
+      "shares": 369,
       "saved": 133,
-      "total_interactions": 3141,
-      "ig_reels_avg_watch_time": 40628,
-      "ig_reels_video_view_total_time": 3562750382,
+      "total_interactions": 3145,
+      "ig_reels_avg_watch_time": 40631,
+      "ig_reels_video_view_total_time": 3568614433,
       "reels_skip_rate": 28.6
      }
     },
@@ -1584,20 +1584,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfzhdnPDPME/",
      "posted_at": "2026-11-16T14:03:37+0000",
-     "age_h": 696.3,
+     "age_h": 714.7,
      "caption": "Uchtadan nechtasi ishladi?",
-     "like_count": 281,
-     "comments_count": 38,
+     "like_count": 284,
+     "comments_count": 39,
      "insights": {
-      "views": 31623,
-      "reach": 20462,
-      "likes": 281,
-      "comments": 38,
+      "views": 31722,
+      "reach": 20580,
+      "likes": 284,
+      "comments": 39,
       "shares": 103,
       "saved": 49,
-      "total_interactions": 501,
-      "ig_reels_avg_watch_time": 34168,
-      "ig_reels_video_view_total_time": 761573361,
+      "total_interactions": 505,
+      "ig_reels_avg_watch_time": 34197,
+      "ig_reels_video_view_total_time": 764727902,
       "reels_skip_rate": 41
      }
     },
@@ -1607,20 +1607,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfzUmkWD1NG/",
      "posted_at": "2026-11-16T12:09:59+0000",
-     "age_h": 698.2,
+     "age_h": 716.6,
      "caption": "Tish nechanchi piyolada?",
-     "like_count": 1310,
-     "comments_count": 9229,
+     "like_count": 1311,
+     "comments_count": 9239,
      "insights": {
-      "views": 185790,
+      "views": 186041,
       "reach": 103415,
-      "likes": 1310,
-      "comments": 9229,
+      "likes": 1311,
+      "comments": 9239,
       "shares": 562,
       "saved": 129,
-      "total_interactions": 11442,
-      "ig_reels_avg_watch_time": 30978,
-      "ig_reels_video_view_total_time": 3581029250,
+      "total_interactions": 11453,
+      "ig_reels_avg_watch_time": 30979,
+      "ig_reels_video_view_total_time": 3585930335,
       "reels_skip_rate": 33.4
      }
     },
@@ -1630,20 +1630,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfpF0JZgNpD/",
      "posted_at": "2026-11-12T12:48:23+0000",
-     "age_h": 793.6,
+     "age_h": 812.0,
      "caption": "Yolg'onchi nechanchi raqam: 1, 2 yoki 3?",
      "like_count": 4173,
-     "comments_count": 10701,
+     "comments_count": 10712,
      "insights": {
-      "views": 369842,
-      "reach": 244525,
+      "views": 370122,
+      "reach": 244711,
       "likes": 4173,
-      "comments": 10701,
+      "comments": 10712,
       "shares": 956,
-      "saved": 329,
-      "total_interactions": 16486,
-      "ig_reels_avg_watch_time": 35219,
-      "ig_reels_video_view_total_time": 8653005420,
+      "saved": 330,
+      "total_interactions": 16498,
+      "ig_reels_avg_watch_time": 35217,
+      "ig_reels_video_view_total_time": 8659474504,
       "reels_skip_rate": 27.7
      }
     },
@@ -1653,20 +1653,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfVBYwJtjTZ/",
      "posted_at": "2026-11-04T17:49:31+0000",
-     "age_h": 980.6,
+     "age_h": 999.0,
      "caption": "Nonushta qilish majburiymi?",
-     "like_count": 4414,
+     "like_count": 4423,
      "comments_count": 63,
      "insights": {
-      "views": 104198,
-      "reach": 82545,
-      "likes": 4414,
+      "views": 104398,
+      "reach": 82580,
+      "likes": 4423,
       "comments": 63,
-      "shares": 2165,
+      "shares": 2170,
       "saved": 394,
-      "total_interactions": 7287,
-      "ig_reels_avg_watch_time": 42641,
-      "ig_reels_video_view_total_time": 3665023830,
+      "total_interactions": 7302,
+      "ig_reels_avg_watch_time": 42621,
+      "ig_reels_video_view_total_time": 3671087598,
       "reels_skip_rate": 24.1
      }
     },
@@ -1676,20 +1676,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfPewagtrdf/",
      "posted_at": "2026-11-02T14:07:13+0000",
-     "age_h": 1032.3,
+     "age_h": 1050.7,
      "caption": "Siz qaysi nonni yeysiz: oq yoki qorami?",
-     "like_count": 6390,
+     "like_count": 6392,
      "comments_count": 46,
      "insights": {
-      "views": 189213,
-      "reach": 142665,
-      "likes": 6390,
+      "views": 189360,
+      "reach": 142744,
+      "likes": 6392,
       "comments": 46,
-      "shares": 3931,
-      "saved": 658,
-      "total_interactions": 11382,
-      "ig_reels_avg_watch_time": 47276,
-      "ig_reels_video_view_total_time": 7144373494,
+      "shares": 3940,
+      "saved": 659,
+      "total_interactions": 11395,
+      "ig_reels_avg_watch_time": 47269,
+      "ig_reels_video_view_total_time": 7149585033,
       "reels_skip_rate": 24.2
      }
     },
@@ -1699,20 +1699,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfNAVPAlZ7N/",
      "posted_at": "2026-11-01T15:01:39+0000",
-     "age_h": 1055.4,
+     "age_h": 1073.8,
      "caption": "Idish nechanchi daqiqada yarmigacha to'lgan edi? 🦠 Kommentga yozing, to'g'ri javobni pin qilamiz!",
      "like_count": 2733,
-     "comments_count": 6486,
+     "comments_count": 6487,
      "insights": {
-      "views": 352101,
-      "reach": 218653,
+      "views": 352184,
+      "reach": 218711,
       "likes": 2733,
-      "comments": 6486,
+      "comments": 6487,
       "shares": 202,
       "saved": 152,
-      "total_interactions": 9763,
-      "ig_reels_avg_watch_time": 19202,
-      "ig_reels_video_view_total_time": 4304811355,
+      "total_interactions": 9764,
+      "ig_reels_avg_watch_time": 19201,
+      "ig_reels_video_view_total_time": 4305658706,
       "reels_skip_rate": 25.7
      }
     },
@@ -1722,20 +1722,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfMyl7HAk6d/",
      "posted_at": "2026-11-01T13:01:48+0000",
-     "age_h": 1057.4,
+     "age_h": 1075.8,
      "caption": "Bir sutkada soat va minut millari necha marta ustma-ust tushadi? 🕛 Kommentga yozing, to'g'ri javobni pin qilamiz!",
      "like_count": 308,
      "comments_count": 341,
      "insights": {
-      "views": 56909,
+      "views": 56953,
       "reach": 36736,
       "likes": 308,
       "comments": 341,
       "shares": 24,
       "saved": 25,
       "total_interactions": 730,
-      "ig_reels_avg_watch_time": 11099,
-      "ig_reels_video_view_total_time": 427941650,
+      "ig_reels_avg_watch_time": 11098,
+      "ig_reels_video_view_total_time": 428271634,
       "reels_skip_rate": 37.3
      }
     },
@@ -1745,20 +1745,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfMq5BjkZ6Y/",
      "posted_at": "2026-11-01T11:54:23+0000",
-     "age_h": 1058.5,
+     "age_h": 1076.9,
      "caption": "Nechtasi sut emizuvchi? 🐬🦇🐧 Kommentga yozing, to'g'ri javobni pin qilamiz!",
      "like_count": 1763,
-     "comments_count": 3277,
+     "comments_count": 3278,
      "insights": {
-      "views": 380694,
-      "reach": 243758,
+      "views": 380788,
+      "reach": 243822,
       "likes": 1763,
-      "comments": 3277,
+      "comments": 3278,
       "shares": 112,
-      "saved": 100,
+      "saved": 99,
       "total_interactions": 5388,
       "ig_reels_avg_watch_time": 15474,
-      "ig_reels_video_view_total_time": 3815118064,
+      "ig_reels_video_view_total_time": 3816085741,
       "reels_skip_rate": 26.2
      }
     },
@@ -1768,20 +1768,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfKiaWoiWV_/",
      "posted_at": "2026-10-31T16:01:36+0000",
-     "age_h": 1078.4,
+     "age_h": 1096.8,
      "caption": "Nonni ushlay oldingizmi? Skrinshotni kommentga tashlang!",
-     "like_count": 6969,
-     "comments_count": 1991,
+     "like_count": 6970,
+     "comments_count": 1992,
      "insights": {
-      "views": 432255,
+      "views": 432315,
       "reach": 219370,
-      "likes": 6969,
-      "comments": 1991,
+      "likes": 6970,
+      "comments": 1992,
       "shares": 220,
       "saved": 150,
-      "total_interactions": 9540,
+      "total_interactions": 9542,
       "ig_reels_avg_watch_time": 11191,
-      "ig_reels_video_view_total_time": 2552282635,
+      "ig_reels_video_view_total_time": 2552574482,
       "reels_skip_rate": 27.1
      }
     },
@@ -1791,20 +1791,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfKUrkEgmDP/",
      "posted_at": "2026-10-31T14:02:25+0000",
-     "age_h": 1080.3,
+     "age_h": 1098.8,
      "caption": "Nechta pas sanadingiz? Kommentga yozing, to'g'ri javobni pin qilamiz!",
      "like_count": 1086,
      "comments_count": 1005,
      "insights": {
-      "views": 159621,
+      "views": 159652,
       "reach": 124028,
       "likes": 1086,
       "comments": 1005,
       "shares": 227,
       "saved": 68,
       "total_interactions": 2450,
-      "ig_reels_avg_watch_time": 20676,
-      "ig_reels_video_view_total_time": 2612784955,
+      "ig_reels_avg_watch_time": 20675,
+      "ig_reels_video_view_total_time": 2613232440,
       "reels_skip_rate": 22.3
      }
     },
@@ -1814,20 +1814,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfKG3KGAGjr/",
      "posted_at": "2026-10-31T12:00:45+0000",
-     "age_h": 1082.4,
+     "age_h": 1100.8,
      "caption": "Nechta quti sanadingiz? Kommentga yozing, to'g'ri javobni pin qilamiz!",
-     "like_count": 1829,
-     "comments_count": 8612,
+     "like_count": 1828,
+     "comments_count": 8617,
      "insights": {
-      "views": 274242,
+      "views": 274335,
       "reach": 158326,
-      "likes": 1829,
-      "comments": 8612,
+      "likes": 1828,
+      "comments": 8617,
       "shares": 150,
       "saved": 88,
-      "total_interactions": 10842,
-      "ig_reels_avg_watch_time": 16113,
-      "ig_reels_video_view_total_time": 2641883565,
+      "total_interactions": 10845,
+      "ig_reels_avg_watch_time": 16112,
+      "ig_reels_video_view_total_time": 2642757133,
       "reels_skip_rate": 32.1
      }
     },
@@ -1837,20 +1837,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfHv7NCleYh/",
      "posted_at": "2026-10-30T14:02:25+0000",
-     "age_h": 1104.3,
+     "age_h": 1122.8,
      "caption": "Siz nima dedingiz?",
-     "like_count": 4045,
+     "like_count": 4044,
      "comments_count": 758,
      "insights": {
-      "views": 377729,
+      "views": 377787,
       "reach": 267546,
-      "likes": 4045,
+      "likes": 4044,
       "comments": 758,
       "shares": 3846,
       "saved": 393,
-      "total_interactions": 9529,
+      "total_interactions": 9528,
       "ig_reels_avg_watch_time": 23219,
-      "ig_reels_video_view_total_time": 6498616579,
+      "ig_reels_video_view_total_time": 6499642074,
       "reels_skip_rate": 24.3
      }
     },
@@ -1860,20 +1860,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfHbRxTkvjR/",
      "posted_at": "2026-10-30T11:01:37+0000",
-     "age_h": 1107.4,
+     "age_h": 1125.8,
      "caption": "Sizda nechchi chiqdi?",
-     "like_count": 5958,
-     "comments_count": 3701,
+     "like_count": 5959,
+     "comments_count": 3703,
      "insights": {
-      "views": 480606,
-      "reach": 332253,
-      "likes": 5958,
-      "comments": 3701,
-      "shares": 4395,
-      "saved": 784,
-      "total_interactions": 15637,
-      "ig_reels_avg_watch_time": 23742,
-      "ig_reels_video_view_total_time": 8073962252,
+      "views": 480714,
+      "reach": 332326,
+      "likes": 5959,
+      "comments": 3703,
+      "shares": 4397,
+      "saved": 785,
+      "total_interactions": 15643,
+      "ig_reels_avg_watch_time": 23743,
+      "ig_reels_video_view_total_time": 8075961023,
       "reels_skip_rate": 38.1
      }
     },
@@ -1883,20 +1883,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfFLADqCR_D/",
      "posted_at": "2026-10-29T14:00:45+0000",
-     "age_h": 1128.4,
+     "age_h": 1146.8,
      "caption": "Sizga qaysi tomonga aylanyapti?",
      "like_count": 992,
-     "comments_count": 189,
+     "comments_count": 190,
      "insights": {
-      "views": 202957,
+      "views": 203011,
       "reach": 134991,
       "likes": 992,
-      "comments": 189,
+      "comments": 190,
       "shares": 499,
       "saved": 96,
-      "total_interactions": 1850,
-      "ig_reels_avg_watch_time": 23917,
-      "ig_reels_video_view_total_time": 3396975193,
+      "total_interactions": 1851,
+      "ig_reels_avg_watch_time": 23919,
+      "ig_reels_video_view_total_time": 3397981375,
       "reels_skip_rate": 25.8
      }
     },
@@ -1906,12 +1906,12 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfFEp45DswN/",
      "posted_at": "2026-10-29T13:05:45+0000",
-     "age_h": 1129.3,
+     "age_h": 1147.7,
      "caption": "Sizga qaysi biri ko'rindi?",
      "like_count": 934,
      "comments_count": 58,
      "insights": {
-      "views": 135296,
+      "views": 135322,
       "reach": 100207,
       "likes": 934,
       "comments": 58,
@@ -1919,7 +1919,7 @@
       "saved": 71,
       "total_interactions": 1381,
       "ig_reels_avg_watch_time": 22184,
-      "ig_reels_video_view_total_time": 2339180971,
+      "ig_reels_video_view_total_time": 2339629080,
       "reels_skip_rate": 26.9
      }
     },
@@ -1929,20 +1929,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfEvkcOCVyJ/",
      "posted_at": "2026-10-29T10:02:25+0000",
-     "age_h": 1132.3,
+     "age_h": 1150.8,
      "caption": "Nafasingizni sezyapsizmi?",
-     "like_count": 744,
+     "like_count": 743,
      "comments_count": 22,
      "insights": {
-      "views": 68121,
-      "reach": 45118,
-      "likes": 744,
+      "views": 68145,
+      "reach": 45139,
+      "likes": 743,
       "comments": 22,
       "shares": 891,
       "saved": 55,
-      "total_interactions": 1776,
+      "total_interactions": 1775,
       "ig_reels_avg_watch_time": 21386,
-      "ig_reels_video_view_total_time": 1056875593,
+      "ig_reels_video_view_total_time": 1057331331,
       "reels_skip_rate": 30.6
      }
     },
@@ -1952,20 +1952,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfCtepIk1dx/",
      "posted_at": "2026-10-28T15:05:02+0000",
-     "age_h": 1151.3,
+     "age_h": 1169.7,
      "caption": "Ikkalasini topdingizmi?",
-     "like_count": 3776,
+     "like_count": 3775,
      "comments_count": 394,
      "insights": {
-      "views": 211082,
-      "reach": 168295,
-      "likes": 3776,
+      "views": 211114,
+      "reach": 168423,
+      "likes": 3775,
       "comments": 394,
       "shares": 675,
       "saved": 184,
-      "total_interactions": 5204,
+      "total_interactions": 5203,
       "ig_reels_avg_watch_time": 35256,
-      "ig_reels_video_view_total_time": 6083959535,
+      "ig_reels_video_view_total_time": 6084851959,
       "reels_skip_rate": 25
      }
     },
@@ -1975,20 +1975,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfCfg50EbQP/",
      "posted_at": "2026-10-28T13:02:10+0000",
-     "age_h": 1153.4,
+     "age_h": 1171.8,
      "caption": "Nechanchi ishorada topdingiz?",
-     "like_count": 3017,
-     "comments_count": 420,
+     "like_count": 3015,
+     "comments_count": 421,
      "insights": {
-      "views": 197797,
+      "views": 197823,
       "reach": 147470,
-      "likes": 3017,
-      "comments": 420,
+      "likes": 3015,
+      "comments": 421,
       "shares": 552,
       "saved": 161,
-      "total_interactions": 4273,
-      "ig_reels_avg_watch_time": 32366,
-      "ig_reels_video_view_total_time": 5004198435,
+      "total_interactions": 4272,
+      "ig_reels_avg_watch_time": 32367,
+      "ig_reels_video_view_total_time": 5005002776,
       "reels_skip_rate": 23.2
      }
     },
@@ -1998,20 +1998,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfCRu9Qjuhb/",
      "posted_at": "2026-10-28T11:02:24+0000",
-     "age_h": 1155.3,
+     "age_h": 1173.8,
      "caption": "Nechanchi zinada yiqildingiz?",
-     "like_count": 1687,
+     "like_count": 1686,
      "comments_count": 349,
      "insights": {
-      "views": 144514,
+      "views": 144545,
       "reach": 106130,
-      "likes": 1687,
+      "likes": 1686,
       "comments": 349,
-      "shares": 340,
+      "shares": 341,
       "saved": 131,
       "total_interactions": 2641,
-      "ig_reels_avg_watch_time": 30845,
-      "ig_reels_video_view_total_time": 3531033539,
+      "ig_reels_avg_watch_time": 30846,
+      "ig_reels_video_view_total_time": 3531923832,
       "reels_skip_rate": 29.3
      }
     },
@@ -2021,20 +2021,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De_-EMMiNdy/",
      "posted_at": "2026-10-27T13:31:40+0000",
-     "age_h": 1176.9,
+     "age_h": 1195.3,
      "caption": "3 tadan nechtasini topdingiz?",
      "like_count": 1473,
      "comments_count": 810,
      "insights": {
-      "views": 90182,
+      "views": 90211,
       "reach": 50546,
       "likes": 1473,
       "comments": 810,
       "shares": 646,
       "saved": 102,
       "total_interactions": 3148,
-      "ig_reels_avg_watch_time": 42484,
-      "ig_reels_video_view_total_time": 2431533043,
+      "ig_reels_avg_watch_time": 42481,
+      "ig_reels_video_view_total_time": 2432345661,
       "reels_skip_rate": 32.5
      }
     },
@@ -2044,20 +2044,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De_3LZFAVms/",
      "posted_at": "2026-10-27T12:31:43+0000",
-     "age_h": 1177.9,
+     "age_h": 1196.3,
      "caption": "5 tadan nechtasini uddaladingiz?",
      "like_count": 439,
      "comments_count": 89,
      "insights": {
-      "views": 56180,
-      "reach": 35691,
+      "views": 56196,
+      "reach": 35704,
       "likes": 439,
       "comments": 89,
       "shares": 86,
       "saved": 66,
       "total_interactions": 727,
-      "ig_reels_avg_watch_time": 21671,
-      "ig_reels_video_view_total_time": 889212108,
+      "ig_reels_avg_watch_time": 21669,
+      "ig_reels_video_view_total_time": 889486514,
       "reels_skip_rate": 40
      }
     },
@@ -2067,20 +2067,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De_wUCKDq7a/",
      "posted_at": "2026-10-27T11:31:34+0000",
-     "age_h": 1178.9,
+     "age_h": 1197.3,
      "caption": "Kitobni kim o‘g‘irladi?",
      "like_count": 986,
-     "comments_count": 566,
+     "comments_count": 567,
      "insights": {
-      "views": 86799,
-      "reach": 46096,
+      "views": 86817,
+      "reach": 46118,
       "likes": 986,
-      "comments": 566,
+      "comments": 567,
       "shares": 119,
       "saved": 56,
       "total_interactions": 1817,
-      "ig_reels_avg_watch_time": 31899,
-      "ig_reels_video_view_total_time": 1640721470,
+      "ig_reels_avg_watch_time": 31897,
+      "ig_reels_video_view_total_time": 1641080850,
       "reels_skip_rate": 39.6
      }
     },
@@ -2090,20 +2090,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De9gL_ZjyZI/",
      "posted_at": "2026-10-26T14:33:40+0000",
-     "age_h": 1199.8,
+     "age_h": 1218.2,
      "caption": "Hisobingiz nechchi chiqdi?",
-     "like_count": 8620,
-     "comments_count": 7880,
+     "like_count": 8621,
+     "comments_count": 7883,
      "insights": {
-      "views": 436348,
+      "views": 436475,
       "reach": 292431,
-      "likes": 8620,
-      "comments": 7880,
+      "likes": 8621,
+      "comments": 7883,
       "shares": 3359,
       "saved": 466,
-      "total_interactions": 20918,
-      "ig_reels_avg_watch_time": 38048,
-      "ig_reels_video_view_total_time": 11988134534,
+      "total_interactions": 20922,
+      "ig_reels_avg_watch_time": 38047,
+      "ig_reels_video_view_total_time": 11991208540,
       "reels_skip_rate": 28.2
      }
     },
@@ -2113,20 +2113,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De9ZNP2CnrF/",
      "posted_at": "2026-10-26T13:31:33+0000",
-     "age_h": 1200.9,
+     "age_h": 1219.3,
      "caption": "O'g'ri kim?",
-     "like_count": 2710,
-     "comments_count": 4182,
+     "like_count": 2709,
+     "comments_count": 4183,
      "insights": {
-      "views": 221315,
+      "views": 221368,
       "reach": 117414,
-      "likes": 2710,
-      "comments": 4182,
+      "likes": 2709,
+      "comments": 4183,
       "shares": 407,
       "saved": 175,
       "total_interactions": 7713,
-      "ig_reels_avg_watch_time": 33393,
-      "ig_reels_video_view_total_time": 4422071581,
+      "ig_reels_avg_watch_time": 33390,
+      "ig_reels_video_view_total_time": 4422984619,
       "reels_skip_rate": 30
      }
     },
@@ -2136,12 +2136,12 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De9SULkgv7F/",
      "posted_at": "2026-10-26T12:31:26+0000",
-     "age_h": 1201.9,
+     "age_h": 1220.3,
      "caption": "Sizda yashil nuqta chiqdimi?",
      "like_count": 1697,
      "comments_count": 162,
      "insights": {
-      "views": 135826,
+      "views": 135844,
       "reach": 97291,
       "likes": 1697,
       "comments": 162,
@@ -2149,7 +2149,7 @@
       "saved": 144,
       "total_interactions": 3253,
       "ig_reels_avg_watch_time": 25744,
-      "ig_reels_video_view_total_time": 2729943478,
+      "ig_reels_video_view_total_time": 2730425200,
       "reels_skip_rate": 36
      }
     },
@@ -2159,20 +2159,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De9MeQSjobm/",
      "posted_at": "2026-10-26T11:41:25+0000",
-     "age_h": 1202.7,
+     "age_h": 1221.1,
      "caption": "Registon rangli ko'rindimi?",
-     "like_count": 2188,
+     "like_count": 2187,
      "comments_count": 174,
      "insights": {
-      "views": 164053,
+      "views": 164073,
       "reach": 116238,
-      "likes": 2188,
+      "likes": 2187,
       "comments": 174,
       "shares": 797,
       "saved": 181,
-      "total_interactions": 3546,
-      "ig_reels_avg_watch_time": 28293,
-      "ig_reels_video_view_total_time": 3568511455,
+      "total_interactions": 3545,
+      "ig_reels_avg_watch_time": 28294,
+      "ig_reels_video_view_total_time": 3569045342,
       "reels_skip_rate": 32.2
      }
     },
@@ -2182,20 +2182,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De7FkYaD05H/",
      "posted_at": "2026-10-25T16:01:43+0000",
-     "age_h": 1222.4,
+     "age_h": 1240.8,
      "caption": "Tilingizni sezyapsizmi?",
-     "like_count": 11077,
+     "like_count": 11074,
      "comments_count": 385,
      "insights": {
-      "views": 632640,
+      "views": 632821,
       "reach": 483529,
-      "likes": 11077,
+      "likes": 11074,
       "comments": 385,
-      "shares": 52519,
+      "shares": 52523,
       "saved": 818,
-      "total_interactions": 65383,
-      "ig_reels_avg_watch_time": 27134,
-      "ig_reels_video_view_total_time": 13646943239,
+      "total_interactions": 65384,
+      "ig_reels_avg_watch_time": 27135,
+      "ig_reels_video_view_total_time": 13651316890,
       "reels_skip_rate": 22.8
      }
     },
@@ -2205,20 +2205,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De67ErECaYv/",
      "posted_at": "2026-10-25T14:29:24+0000",
-     "age_h": 1223.9,
+     "age_h": 1242.3,
      "caption": "Hisobingiz nechchi chiqdi?",
-     "like_count": 32607,
-     "comments_count": 6287,
+     "like_count": 32596,
+     "comments_count": 6288,
      "insights": {
-      "views": 1476414,
+      "views": 1476603,
       "reach": 1090489,
-      "likes": 32607,
-      "comments": 6287,
-      "shares": 31825,
-      "saved": 3368,
-      "total_interactions": 77056,
+      "likes": 32596,
+      "comments": 6288,
+      "shares": 31826,
+      "saved": 3365,
+      "total_interactions": 77043,
       "ig_reels_avg_watch_time": 35777,
-      "ig_reels_video_view_total_time": 39920588515,
+      "ig_reels_video_view_total_time": 39925206352,
       "reels_skip_rate": 31.3
      }
     },
@@ -2228,20 +2228,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De6mpnyFEII/",
      "posted_at": "2026-10-25T11:31:14+0000",
-     "age_h": 1226.9,
+     "age_h": 1245.3,
      "caption": "O'g'ri kim?",
-     "like_count": 15504,
-     "comments_count": 14019,
+     "like_count": 15499,
+     "comments_count": 14018,
      "insights": {
-      "views": 850283,
+      "views": 850348,
       "reach": 517504,
-      "likes": 15504,
-      "comments": 14019,
+      "likes": 15499,
+      "comments": 14018,
       "shares": 4419,
       "saved": 853,
-      "total_interactions": 35889,
-      "ig_reels_avg_watch_time": 40160,
-      "ig_reels_video_view_total_time": 21809437426,
+      "total_interactions": 35882,
+      "ig_reels_avg_watch_time": 40157,
+      "ig_reels_video_view_total_time": 21810096207,
       "reels_skip_rate": 25.5
      }
     },
@@ -2251,20 +2251,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De4dUwpoL2v/",
      "posted_at": "2026-10-24T15:30:59+0000",
-     "age_h": 1246.9,
+     "age_h": 1265.3,
      "caption": "Siz nimani tanladingiz?",
-     "like_count": 13718,
+     "like_count": 13717,
      "comments_count": 1157,
      "insights": {
-      "views": 713657,
+      "views": 713727,
       "reach": 546756,
-      "likes": 13718,
+      "likes": 13717,
       "comments": 1157,
       "shares": 11750,
       "saved": 1055,
-      "total_interactions": 28927,
+      "total_interactions": 28925,
       "ig_reels_avg_watch_time": 30790,
-      "ig_reels_video_view_total_time": 17884497285,
+      "ig_reels_video_view_total_time": 17886178794,
       "reels_skip_rate": 25.9
      }
     },
@@ -2274,20 +2274,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De4PlqiCGfe/",
      "posted_at": "2026-10-24T13:31:38+0000",
-     "age_h": 1248.9,
+     "age_h": 1267.3,
      "caption": "Sizda rangli ko'rindimi?",
-     "like_count": 8729,
+     "like_count": 8725,
      "comments_count": 486,
      "insights": {
-      "views": 514749,
+      "views": 514827,
       "reach": 385290,
-      "likes": 8729,
+      "likes": 8725,
       "comments": 486,
       "shares": 7943,
       "saved": 900,
-      "total_interactions": 18847,
-      "ig_reels_avg_watch_time": 32467,
-      "ig_reels_video_view_total_time": 13227855988,
+      "total_interactions": 18843,
+      "ig_reels_avg_watch_time": 32466,
+      "ig_reels_video_view_total_time": 13229681833,
       "reels_skip_rate": 33.6
      }
     },
@@ -2297,20 +2297,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/De4B5C6DYUc/",
      "posted_at": "2026-10-24T11:31:38+0000",
-     "age_h": 1250.9,
+     "age_h": 1269.3,
      "caption": "Siz nechta dedingiz?",
-     "like_count": 20832,
-     "comments_count": 2510,
+     "like_count": 20838,
+     "comments_count": 2513,
      "insights": {
-      "views": 963182,
+      "views": 963666,
       "reach": 707095,
-      "likes": 20832,
-      "comments": 2510,
-      "shares": 25695,
-      "saved": 1986,
-      "total_interactions": 52793,
+      "likes": 20838,
+      "comments": 2513,
+      "shares": 25701,
+      "saved": 1988,
+      "total_interactions": 52810,
       "ig_reels_avg_watch_time": 36565,
-      "ig_reels_video_view_total_time": 26555751059,
+      "ig_reels_video_view_total_time": 26569075418,
       "reels_skip_rate": 28.5
      }
     },
@@ -2320,20 +2320,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Dey4VMCCLfb/",
      "posted_at": "2026-10-22T11:31:47+0000",
-     "age_h": 1298.9,
+     "age_h": 1317.3,
      "caption": "Qaysi raqamlarni ko'rdingiz?",
-     "like_count": 1706,
-     "comments_count": 230,
+     "like_count": 1705,
+     "comments_count": 231,
      "insights": {
-      "views": 138771,
+      "views": 138788,
       "reach": 102541,
-      "likes": 1706,
-      "comments": 230,
+      "likes": 1705,
+      "comments": 231,
       "shares": 488,
       "saved": 75,
       "total_interactions": 2599,
       "ig_reels_avg_watch_time": 24259,
-      "ig_reels_video_view_total_time": 2706840587,
+      "ig_reels_video_view_total_time": 2707229264,
       "reels_skip_rate": 35.4
      }
     },
@@ -2343,20 +2343,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Dey0-vrE7IW/",
      "posted_at": "2026-10-22T11:03:49+0000",
-     "age_h": 1299.3,
+     "age_h": 1317.7,
      "caption": "5 tadan nechtasini topdingiz?",
-     "like_count": 2468,
-     "comments_count": 805,
+     "like_count": 2467,
+     "comments_count": 806,
      "insights": {
-      "views": 149133,
+      "views": 149153,
       "reach": 109609,
-      "likes": 2468,
-      "comments": 805,
+      "likes": 2467,
+      "comments": 806,
       "shares": 504,
       "saved": 133,
       "total_interactions": 4063,
-      "ig_reels_avg_watch_time": 41548,
-      "ig_reels_video_view_total_time": 5011464439,
+      "ig_reels_avg_watch_time": 41547,
+      "ig_reels_video_view_total_time": 5012140128,
       "reels_skip_rate": 22.3
      }
     },
@@ -2366,20 +2366,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DexAVhLFHj6/",
      "posted_at": "2026-10-21T18:03:24+0000",
-     "age_h": 1316.3,
+     "age_h": 1334.7,
      "caption": "Sizniki qaysi: chapmi yoki o'ngmi?",
-     "like_count": 2843,
+     "like_count": 2842,
      "comments_count": 677,
      "insights": {
-      "views": 300284,
-      "reach": 210734,
-      "likes": 2843,
+      "views": 300326,
+      "reach": 211165,
+      "likes": 2842,
       "comments": 677,
       "shares": 1518,
-      "saved": 502,
-      "total_interactions": 5919,
-      "ig_reels_avg_watch_time": 30371,
-      "ig_reels_video_view_total_time": 7041721755,
+      "saved": 501,
+      "total_interactions": 5917,
+      "ig_reels_avg_watch_time": 30370,
+      "ig_reels_video_view_total_time": 7042581028,
       "reels_skip_rate": 22.8
      }
     },
@@ -2389,20 +2389,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Dew81gLFbSq/",
      "posted_at": "2026-10-21T17:32:29+0000",
-     "age_h": 1316.8,
+     "age_h": 1335.3,
      "caption": "Nechtasida tuzoqqa tushdingiz?",
-     "like_count": 15101,
-     "comments_count": 5411,
+     "like_count": 15109,
+     "comments_count": 5417,
      "insights": {
-      "views": 783593,
+      "views": 784049,
       "reach": 596807,
-      "likes": 15101,
-      "comments": 5411,
-      "shares": 10390,
+      "likes": 15109,
+      "comments": 5417,
+      "shares": 10403,
       "saved": 1108,
-      "total_interactions": 33248,
-      "ig_reels_avg_watch_time": 38434,
-      "ig_reels_video_view_total_time": 23973203696,
+      "total_interactions": 33276,
+      "ig_reels_avg_watch_time": 38436,
+      "ig_reels_video_view_total_time": 23987185014,
       "reels_skip_rate": 26.4
      }
     },
@@ -2412,20 +2412,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DewcTkpjOo7/",
      "posted_at": "2026-10-21T12:48:11+0000",
-     "age_h": 1321.6,
+     "age_h": 1340.0,
      "caption": "Siz qaysi biriga ishongandingiz?",
-     "like_count": 4980,
+     "like_count": 4974,
      "comments_count": 85,
      "insights": {
-      "views": 194734,
+      "views": 194761,
       "reach": 152994,
-      "likes": 4980,
+      "likes": 4974,
       "comments": 85,
       "shares": 4637,
       "saved": 691,
-      "total_interactions": 10846,
-      "ig_reels_avg_watch_time": 25492,
-      "ig_reels_video_view_total_time": 4085959835,
+      "total_interactions": 10839,
+      "ig_reels_avg_watch_time": 25491,
+      "ig_reels_video_view_total_time": 4086358630,
       "reels_skip_rate": 26.3
      }
     },
@@ -2435,20 +2435,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeuG2Mtly4u/",
      "posted_at": "2026-10-20T15:02:15+0000",
-     "age_h": 1343.4,
+     "age_h": 1361.8,
      "caption": "Qaysi tovushgacha eshitdingiz?",
      "like_count": 949,
-     "comments_count": 214,
+     "comments_count": 216,
      "insights": {
-      "views": 87825,
+      "views": 87840,
       "reach": 64927,
       "likes": 949,
-      "comments": 214,
+      "comments": 216,
       "shares": 306,
       "saved": 177,
-      "total_interactions": 1765,
-      "ig_reels_avg_watch_time": 29637,
-      "ig_reels_video_view_total_time": 2123972297,
+      "total_interactions": 1767,
+      "ig_reels_avg_watch_time": 29638,
+      "ig_reels_video_view_total_time": 2124413405,
       "reels_skip_rate": 25
      }
     },
@@ -2458,20 +2458,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeuAB9fCc3W/",
      "posted_at": "2026-10-20T14:02:46+0000",
-     "age_h": 1344.3,
+     "age_h": 1362.8,
      "caption": "Pulsingiz nechchi chiqdi?",
-     "like_count": 3045,
-     "comments_count": 1228,
+     "like_count": 3044,
+     "comments_count": 1229,
      "insights": {
-      "views": 300259,
+      "views": 300283,
       "reach": 225489,
-      "likes": 3045,
-      "comments": 1228,
+      "likes": 3044,
+      "comments": 1229,
       "shares": 723,
       "saved": 538,
       "total_interactions": 5812,
-      "ig_reels_avg_watch_time": 30252,
-      "ig_reels_video_view_total_time": 7020972853,
+      "ig_reels_avg_watch_time": 30253,
+      "ig_reels_video_view_total_time": 7021629251,
       "reels_skip_rate": 24.5
      }
     },
@@ -2481,20 +2481,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Det5GaIkZzO/",
      "posted_at": "2026-10-20T13:02:28+0000",
-     "age_h": 1345.3,
+     "age_h": 1363.8,
      "caption": "5 tadan nechtasini topdingiz?",
-     "like_count": 7114,
-     "comments_count": 2265,
+     "like_count": 7113,
+     "comments_count": 2268,
      "insights": {
-      "views": 466027,
+      "views": 466078,
       "reach": 367493,
-      "likes": 7114,
-      "comments": 2265,
+      "likes": 7113,
+      "comments": 2268,
       "shares": 1778,
-      "saved": 399,
-      "total_interactions": 12003,
+      "saved": 398,
+      "total_interactions": 12004,
       "ig_reels_avg_watch_time": 38006,
-      "ig_reels_video_view_total_time": 14548407271,
+      "ig_reels_video_view_total_time": 14550026137,
       "reels_skip_rate": 25.4
      }
     },
@@ -2504,20 +2504,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DetyQYaE2-3/",
      "posted_at": "2026-10-20T12:02:22+0000",
-     "age_h": 1346.3,
+     "age_h": 1364.8,
      "caption": "Nechta qand deb o'yladingiz?",
      "like_count": 633,
-     "comments_count": 149,
+     "comments_count": 151,
      "insights": {
-      "views": 69071,
-      "reach": 50646,
+      "views": 69094,
+      "reach": 50686,
       "likes": 633,
-      "comments": 149,
+      "comments": 151,
       "shares": 144,
       "saved": 39,
-      "total_interactions": 1004,
-      "ig_reels_avg_watch_time": 21053,
-      "ig_reels_video_view_total_time": 1202085932,
+      "total_interactions": 1006,
+      "ig_reels_avg_watch_time": 21055,
+      "ig_reels_video_view_total_time": 1202574334,
       "reels_skip_rate": 25.4
      }
     },
@@ -2527,20 +2527,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DetrVBllGLW/",
      "posted_at": "2026-10-20T11:02:48+0000",
-     "age_h": 1347.3,
+     "age_h": 1365.8,
      "caption": "Sizningcha, qalinroq o'sadimi?",
      "like_count": 3057,
      "comments_count": 66,
      "insights": {
-      "views": 216095,
+      "views": 216106,
       "reach": 181984,
       "likes": 3057,
       "comments": 66,
       "shares": 1638,
       "saved": 265,
-      "total_interactions": 5237,
-      "ig_reels_avg_watch_time": 23651,
-      "ig_reels_video_view_total_time": 4379177239,
+      "total_interactions": 5236,
+      "ig_reels_avg_watch_time": 23650,
+      "ig_reels_video_view_total_time": 4379391695,
       "reels_skip_rate": 24.4
      }
     },
@@ -2550,12 +2550,12 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeriOHrgtgu/",
      "posted_at": "2026-10-19T15:04:29+0000",
-     "age_h": 1367.3,
+     "age_h": 1385.7,
      "caption": "Siz qaysi hujayra bo'lardingiz?",
      "like_count": 1099,
      "comments_count": 15,
      "insights": {
-      "views": 69175,
+      "views": 69183,
       "reach": 50266,
       "likes": 1099,
       "comments": 15,
@@ -2563,7 +2563,7 @@
       "saved": 51,
       "total_interactions": 1313,
       "ig_reels_avg_watch_time": 23557,
-      "ig_reels_video_view_total_time": 1339372438,
+      "ig_reels_video_view_total_time": 1339507966,
       "reels_skip_rate": 22.7
      }
     },
@@ -2573,20 +2573,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DerUekdiJNQ/",
      "posted_at": "2026-10-19T13:03:43+0000",
-     "age_h": 1369.3,
+     "age_h": 1387.7,
      "caption": "Aybdormi yoki aybsiz?",
-     "like_count": 2320,
-     "comments_count": 201,
+     "like_count": 2321,
+     "comments_count": 202,
      "insights": {
-      "views": 133389,
+      "views": 133397,
       "reach": 107048,
-      "likes": 2320,
-      "comments": 201,
+      "likes": 2321,
+      "comments": 202,
       "shares": 810,
       "saved": 146,
-      "total_interactions": 3611,
-      "ig_reels_avg_watch_time": 21978,
-      "ig_reels_video_view_total_time": 2485652367,
+      "total_interactions": 3613,
+      "ig_reels_avg_watch_time": 21979,
+      "ig_reels_video_view_total_time": 2485825824,
       "reels_skip_rate": 22.8
      }
     },
@@ -2596,20 +2596,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DerGkxzCEXJ/",
      "posted_at": "2026-10-19T11:03:40+0000",
-     "age_h": 1371.3,
+     "age_h": 1389.7,
      "caption": "Siz qaysi organni ko'proq qiynayapsiz?",
-     "like_count": 3906,
+     "like_count": 3905,
      "comments_count": 151,
      "insights": {
-      "views": 161392,
+      "views": 161400,
       "reach": 134150,
-      "likes": 3906,
+      "likes": 3905,
       "comments": 151,
       "shares": 2924,
       "saved": 195,
-      "total_interactions": 7412,
+      "total_interactions": 7411,
       "ig_reels_avg_watch_time": 22150,
-      "ig_reels_video_view_total_time": 3019396769,
+      "ig_reels_video_view_total_time": 3019519351,
       "reels_skip_rate": 25.7
      }
     },
@@ -2619,20 +2619,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Deq4wYIlb2a/",
      "posted_at": "2026-10-19T09:01:43+0000",
-     "age_h": 1373.4,
+     "age_h": 1391.8,
      "caption": "Baliq yog'ingiz hid beryaptimi?",
-     "like_count": 621,
+     "like_count": 620,
      "comments_count": 10,
      "insights": {
-      "views": 51258,
+      "views": 51261,
       "reach": 42020,
-      "likes": 621,
+      "likes": 620,
       "comments": 10,
       "shares": 148,
       "saved": 121,
-      "total_interactions": 944,
+      "total_interactions": 943,
       "ig_reels_avg_watch_time": 15734,
-      "ig_reels_video_view_total_time": 704282543,
+      "ig_reels_video_view_total_time": 704326497,
       "reels_skip_rate": 34.7
      }
     },
@@ -2642,20 +2642,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeqkH1flIGi/",
      "posted_at": "2026-10-19T06:00:52+0000",
-     "age_h": 1376.4,
+     "age_h": 1394.8,
      "caption": "Siz qaysi magniyni ichasiz?",
-     "like_count": 731,
+     "like_count": 730,
      "comments_count": 5,
      "insights": {
-      "views": 53034,
+      "views": 53039,
       "reach": 42900,
-      "likes": 731,
+      "likes": 730,
       "comments": 5,
       "shares": 395,
       "saved": 390,
-      "total_interactions": 1617,
+      "total_interactions": 1616,
       "ig_reels_avg_watch_time": 14742,
-      "ig_reels_video_view_total_time": 679059668,
+      "ig_reels_video_view_total_time": 679155437,
       "reels_skip_rate": 38.4
      }
     },
@@ -2665,21 +2665,21 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DepD_AvlNH_/",
      "posted_at": "2026-10-18T16:00:55+0000",
-     "age_h": 1390.4,
+     "age_h": 1408.8,
      "caption": "Siz necha kun dedingiz?",
-     "like_count": 10585,
-     "comments_count": 1100,
+     "like_count": 10584,
+     "comments_count": 1101,
      "insights": {
-      "views": 447379,
+      "views": 447418,
       "reach": 357096,
-      "likes": 10585,
-      "comments": 1100,
-      "shares": 8142,
-      "saved": 794,
+      "likes": 10584,
+      "comments": 1101,
+      "shares": 8143,
+      "saved": 793,
       "total_interactions": 21423,
       "ig_reels_avg_watch_time": 26803,
-      "ig_reels_video_view_total_time": 9703464626,
-      "reels_skip_rate": 25.7
+      "ig_reels_video_view_total_time": 9704129548,
+      "reels_skip_rate": 25.8
      }
     },
     {
@@ -2688,20 +2688,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Deo9K19DE8e/",
      "posted_at": "2026-10-18T15:01:39+0000",
-     "age_h": 1391.4,
+     "age_h": 1409.8,
      "caption": "Uchtadan nechtasini topdingiz?",
-     "like_count": 31306,
-     "comments_count": 10312,
+     "like_count": 31311,
+     "comments_count": 10323,
      "insights": {
-      "views": 1681436,
-      "reach": 1313081,
-      "likes": 31306,
-      "comments": 10312,
-      "shares": 35418,
+      "views": 1682534,
+      "reach": 1313913,
+      "likes": 31311,
+      "comments": 10323,
+      "shares": 35436,
       "saved": 2882,
-      "total_interactions": 83310,
-      "ig_reels_avg_watch_time": 29354,
-      "ig_reels_video_view_total_time": 39040602439,
+      "total_interactions": 83348,
+      "ig_reels_avg_watch_time": 29355,
+      "ig_reels_video_view_total_time": 39068488919,
       "reels_skip_rate": 32.6
      }
     },
@@ -2711,20 +2711,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Deo2TjfjsHy/",
      "posted_at": "2026-10-18T14:03:53+0000",
-     "age_h": 1392.3,
+     "age_h": 1410.7,
      "caption": "Ikkalasi ham chiqdimi?",
      "like_count": 6244,
-     "comments_count": 732,
+     "comments_count": 733,
      "insights": {
-      "views": 478615,
-      "reach": 374814,
+      "views": 478653,
+      "reach": 374845,
       "likes": 6244,
-      "comments": 732,
-      "shares": 2101,
+      "comments": 733,
+      "shares": 2102,
       "saved": 542,
-      "total_interactions": 10009,
+      "total_interactions": 10010,
       "ig_reels_avg_watch_time": 28231,
-      "ig_reels_video_view_total_time": 10610679544,
+      "ig_reels_video_view_total_time": 10611498692,
       "reels_skip_rate": 25.2
      }
     },
@@ -2734,20 +2734,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Deo0xIdAgyR/",
      "posted_at": "2026-10-18T13:47:59+0000",
-     "age_h": 1392.6,
+     "age_h": 1411.0,
      "caption": "Necha marta qashindingiz?",
-     "like_count": 5109,
-     "comments_count": 5824,
+     "like_count": 5108,
+     "comments_count": 5822,
      "insights": {
-      "views": 362852,
+      "views": 362878,
       "reach": 267047,
-      "likes": 5109,
-      "comments": 5824,
+      "likes": 5108,
+      "comments": 5822,
       "shares": 1291,
       "saved": 324,
-      "total_interactions": 12936,
+      "total_interactions": 12933,
       "ig_reels_avg_watch_time": 27271,
-      "ig_reels_video_view_total_time": 7663002459,
+      "ig_reels_video_view_total_time": 7663718036,
       "reels_skip_rate": 22.9
      }
     },
@@ -2757,12 +2757,12 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Dembw48COE1/",
      "posted_at": "2026-10-17T15:31:09+0000",
-     "age_h": 1414.9,
+     "age_h": 1433.3,
      "caption": "Siz uddaladingizmi?",
      "like_count": 1085,
      "comments_count": 580,
      "insights": {
-      "views": 149252,
+      "views": 149267,
       "reach": 112964,
       "likes": 1085,
       "comments": 580,
@@ -2770,7 +2770,7 @@
       "saved": 101,
       "total_interactions": 2213,
       "ig_reels_avg_watch_time": 25142,
-      "ig_reels_video_view_total_time": 3036205479,
+      "ig_reels_video_view_total_time": 3036562121,
       "reels_skip_rate": 20.9
      }
     },
@@ -2780,20 +2780,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DemU4zwkWc_/",
      "posted_at": "2026-10-17T14:30:36+0000",
-     "age_h": 1415.9,
+     "age_h": 1434.3,
      "caption": "Ruchka necha pul?",
      "like_count": 2885,
      "comments_count": 300,
      "insights": {
-      "views": 200848,
+      "views": 200923,
       "reach": 137924,
       "likes": 2885,
       "comments": 300,
       "shares": 1443,
-      "saved": 232,
-      "total_interactions": 5054,
+      "saved": 233,
+      "total_interactions": 5055,
       "ig_reels_avg_watch_time": 31545,
-      "ig_reels_video_view_total_time": 4782223978,
+      "ig_reels_video_view_total_time": 4783940869,
       "reels_skip_rate": 26.1
      }
     },
@@ -2803,20 +2803,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DemOBdtkgIV/",
      "posted_at": "2026-10-17T13:30:43+0000",
-     "age_h": 1416.9,
+     "age_h": 1435.3,
      "caption": "Og'zingizga suv keldimi?",
-     "like_count": 2495,
+     "like_count": 2494,
      "comments_count": 1127,
      "insights": {
-      "views": 243154,
+      "views": 243166,
       "reach": 189202,
-      "likes": 2495,
+      "likes": 2494,
       "comments": 1127,
       "shares": 458,
       "saved": 162,
-      "total_interactions": 4419,
+      "total_interactions": 4418,
       "ig_reels_avg_watch_time": 22600,
-      "ig_reels_video_view_total_time": 4473288315,
+      "ig_reels_video_view_total_time": 4473508776,
       "reels_skip_rate": 28.8
      }
     },
@@ -2826,20 +2826,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DemIT-IFHmZ/",
      "posted_at": "2026-10-17T12:41:06+0000",
-     "age_h": 1417.7,
+     "age_h": 1436.1,
      "caption": "Qaysi tomoni ochiqroq?",
-     "like_count": 2442,
-     "comments_count": 764,
+     "like_count": 2441,
+     "comments_count": 765,
      "insights": {
-      "views": 210299,
+      "views": 210309,
       "reach": 162160,
-      "likes": 2442,
-      "comments": 764,
+      "likes": 2441,
+      "comments": 765,
       "shares": 789,
       "saved": 163,
       "total_interactions": 4292,
       "ig_reels_avg_watch_time": 21158,
-      "ig_reels_video_view_total_time": 3650344569,
+      "ig_reels_video_view_total_time": 3650513369,
       "reels_skip_rate": 25.6
      }
     },
@@ -2849,20 +2849,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Dejs058F_8-/",
      "posted_at": "2026-10-16T14:02:41+0000",
-     "age_h": 1440.3,
+     "age_h": 1458.8,
      "caption": "Topdingizmi?",
      "like_count": 492,
      "comments_count": 33,
      "insights": {
-      "views": 44014,
+      "views": 44020,
       "reach": 34150,
       "likes": 492,
       "comments": 33,
       "shares": 83,
       "saved": 59,
       "total_interactions": 693,
-      "ig_reels_avg_watch_time": 21285,
-      "ig_reels_video_view_total_time": 770949719,
+      "ig_reels_avg_watch_time": 21286,
+      "ig_reels_video_view_total_time": 771068476,
       "reels_skip_rate": 24.8
      }
     },
@@ -2872,20 +2872,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Deje_KjjgHz/",
      "posted_at": "2026-10-16T12:01:21+0000",
-     "age_h": 1442.4,
+     "age_h": 1460.8,
      "caption": "Hali ham ko'ryapsizmi?",
-     "like_count": 2564,
+     "like_count": 2560,
      "comments_count": 88,
      "insights": {
-      "views": 208464,
+      "views": 208478,
       "reach": 161740,
-      "likes": 2564,
+      "likes": 2560,
       "comments": 88,
-      "shares": 9457,
-      "saved": 155,
-      "total_interactions": 12381,
+      "shares": 9458,
+      "saved": 156,
+      "total_interactions": 12379,
       "ig_reels_avg_watch_time": 21627,
-      "ig_reels_video_view_total_time": 3596367066,
+      "ig_reels_video_view_total_time": 3596654858,
       "reels_skip_rate": 29.1
      }
     },
@@ -2895,20 +2895,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DejSvDljTG-/",
      "posted_at": "2026-10-16T10:14:26+0000",
-     "age_h": 1444.1,
+     "age_h": 1462.6,
      "caption": "Ko'tara oldingizmi?",
      "like_count": 10316,
-     "comments_count": 2168,
+     "comments_count": 2169,
      "insights": {
-      "views": 1556189,
+      "views": 1556296,
       "reach": 1117171,
       "likes": 10316,
-      "comments": 2168,
+      "comments": 2169,
       "shares": 21725,
-      "saved": 1755,
-      "total_interactions": 37757,
+      "saved": 1752,
+      "total_interactions": 37754,
       "ig_reels_avg_watch_time": 24730,
-      "ig_reels_video_view_total_time": 28771467549,
+      "ig_reels_video_view_total_time": 28773197859,
       "reels_skip_rate": 26.8
      }
     },
@@ -2918,20 +2918,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DehK3_4FS_Y/",
      "posted_at": "2026-10-15T14:27:16+0000",
-     "age_h": 1463.9,
+     "age_h": 1482.3,
      "caption": "Siz qancha chiqardingiz?",
-     "like_count": 19654,
-     "comments_count": 6607,
+     "like_count": 19651,
+     "comments_count": 6612,
      "insights": {
-      "views": 1057280,
+      "views": 1057513,
       "reach": 784557,
-      "likes": 19654,
-      "comments": 6607,
-      "shares": 15113,
+      "likes": 19651,
+      "comments": 6612,
+      "shares": 15114,
       "saved": 1585,
-      "total_interactions": 44232,
+      "total_interactions": 44235,
       "ig_reels_avg_watch_time": 26805,
-      "ig_reels_video_view_total_time": 21359905553,
+      "ig_reels_video_view_total_time": 21364253473,
       "reels_skip_rate": 31.1
      }
     },
@@ -2941,20 +2941,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Deg9MP9jKLC/",
      "posted_at": "2026-10-15T12:27:42+0000",
-     "age_h": 1465.9,
+     "age_h": 1484.3,
      "caption": "Eng qiziq tushingiz qanday edi?",
-     "like_count": 5544,
+     "like_count": 5541,
      "comments_count": 1239,
      "insights": {
-      "views": 195621,
+      "views": 195631,
       "reach": 154360,
-      "likes": 5544,
+      "likes": 5541,
       "comments": 1239,
       "shares": 1247,
       "saved": 366,
-      "total_interactions": 8645,
+      "total_interactions": 8642,
       "ig_reels_avg_watch_time": 31544,
-      "ig_reels_video_view_total_time": 5000870211,
+      "ig_reels_video_view_total_time": 5001070915,
       "reels_skip_rate": 30.8
      }
     },
@@ -2964,12 +2964,12 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeeLJ2JgKZa/",
      "posted_at": "2026-10-14T10:32:21+0000",
-     "age_h": 1491.8,
+     "age_h": 1510.3,
      "caption": "Oyog'ingiz sizga bo'ysundimi?",
      "like_count": 3862,
      "comments_count": 478,
      "insights": {
-      "views": 385999,
+      "views": 386020,
       "reach": 281825,
       "likes": 3862,
       "comments": 478,
@@ -2977,7 +2977,7 @@
       "saved": 886,
       "total_interactions": 9928,
       "ig_reels_avg_watch_time": 28905,
-      "ig_reels_video_view_total_time": 8699307200,
+      "ig_reels_video_view_total_time": 8699799946,
       "reels_skip_rate": 27.7
      }
     },
@@ -2987,20 +2987,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DedyR3EN3-0/",
      "posted_at": "2026-10-14T06:55:05+0000",
-     "age_h": 1495.5,
+     "age_h": 1513.9,
      "caption": "Nechta topdingiz?",
      "like_count": 1208,
      "comments_count": 111,
      "insights": {
-      "views": 101878,
+      "views": 101885,
       "reach": 70104,
       "likes": 1208,
       "comments": 111,
       "shares": 752,
       "saved": 127,
       "total_interactions": 2296,
-      "ig_reels_avg_watch_time": 33714,
-      "ig_reels_video_view_total_time": 2478643771,
+      "ig_reels_avg_watch_time": 33716,
+      "ig_reels_video_view_total_time": 2478962999,
       "reels_skip_rate": 30.7
      }
     },
@@ -3010,20 +3010,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DecSho6NSl6/",
      "posted_at": "2026-10-13T16:59:29+0000",
-     "age_h": 1509.4,
+     "age_h": 1527.8,
      "caption": "Necha soniya chiday oldingiz?",
-     "like_count": 1065,
-     "comments_count": 836,
+     "like_count": 1066,
+     "comments_count": 837,
      "insights": {
-      "views": 114782,
+      "views": 114785,
       "reach": 79996,
-      "likes": 1065,
-      "comments": 836,
+      "likes": 1066,
+      "comments": 837,
       "shares": 324,
       "saved": 132,
-      "total_interactions": 2445,
-      "ig_reels_avg_watch_time": 40176,
-      "ig_reels_video_view_total_time": 3440325288,
+      "total_interactions": 2447,
+      "ig_reels_avg_watch_time": 40177,
+      "ig_reels_video_view_total_time": 3440553757,
       "reels_skip_rate": 28.6
      }
     },
@@ -3033,20 +3033,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DecEV5rtM5M/",
      "posted_at": "2026-10-13T14:54:51+0000",
-     "age_h": 1511.5,
+     "age_h": 1529.9,
      "caption": "Necha soniya ushlab turdingiz?",
-     "like_count": 10651,
-     "comments_count": 12497,
+     "like_count": 10657,
+     "comments_count": 12506,
      "insights": {
-      "views": 834185,
-      "reach": 628176,
-      "likes": 10651,
-      "comments": 12497,
+      "views": 834752,
+      "reach": 629165,
+      "likes": 10657,
+      "comments": 12506,
       "shares": 4613,
       "saved": 915,
-      "total_interactions": 29577,
+      "total_interactions": 29590,
       "ig_reels_avg_watch_time": 38772,
-      "ig_reels_video_view_total_time": 25080722583,
+      "ig_reels_video_view_total_time": 25099041126,
       "reels_skip_rate": 28
      }
     },
@@ -3056,20 +3056,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DebkJFUtjEV/",
      "posted_at": "2026-10-13T10:15:06+0000",
-     "age_h": 1516.1,
+     "age_h": 1534.5,
      "caption": "Nechta yuz sanadingiz?",
-     "like_count": 4385,
+     "like_count": 4387,
      "comments_count": 295,
      "insights": {
-      "views": 256748,
+      "views": 256789,
       "reach": 187160,
-      "likes": 4385,
+      "likes": 4387,
       "comments": 295,
-      "shares": 2527,
+      "shares": 2529,
       "saved": 352,
-      "total_interactions": 7886,
-      "ig_reels_avg_watch_time": 38204,
-      "ig_reels_video_view_total_time": 7430859347,
+      "total_interactions": 7889,
+      "ig_reels_avg_watch_time": 38203,
+      "ig_reels_video_view_total_time": 7431909863,
       "reels_skip_rate": 25.9
      }
     },
@@ -3079,12 +3079,12 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DebNAAONtEX/",
      "posted_at": "2026-10-13T06:51:31+0000",
-     "age_h": 1519.5,
+     "age_h": 1537.9,
      "caption": "Nechta xato qildingiz?",
      "like_count": 2388,
      "comments_count": 346,
      "insights": {
-      "views": 110524,
+      "views": 110534,
       "reach": 72018,
       "likes": 2388,
       "comments": 346,
@@ -3092,7 +3092,7 @@
       "saved": 213,
       "total_interactions": 4610,
       "ig_reels_avg_watch_time": 35692,
-      "ig_reels_video_view_total_time": 2511928652,
+      "ig_reels_video_view_total_time": 2512079050,
       "reels_skip_rate": 25.4
      }
     },
@@ -3102,20 +3102,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeZopCtNNaU/",
      "posted_at": "2026-10-12T16:17:12+0000",
-     "age_h": 1534.1,
+     "age_h": 1552.5,
      "caption": "Sutmi yoki Suv?",
-     "like_count": 63811,
-     "comments_count": 13488,
+     "like_count": 63865,
+     "comments_count": 13500,
      "insights": {
-      "views": 3967012,
-      "reach": 3013199,
-      "likes": 63811,
-      "comments": 13488,
-      "shares": 151021,
-      "saved": 7453,
-      "total_interactions": 242941,
-      "ig_reels_avg_watch_time": 24238,
-      "ig_reels_video_view_total_time": 76057112506,
+      "views": 3971356,
+      "reach": 3015308,
+      "likes": 63865,
+      "comments": 13500,
+      "shares": 151095,
+      "saved": 7461,
+      "total_interactions": 243090,
+      "ig_reels_avg_watch_time": 24239,
+      "ig_reels_video_view_total_time": 76145537183,
       "reels_skip_rate": 38.3
      }
     },
@@ -3125,20 +3125,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeY9qrAhcUJ/",
      "posted_at": "2026-10-12T10:01:54+0000",
-     "age_h": 1540.4,
+     "age_h": 1558.8,
      "caption": "Siz ham eshitganmisiz?",
-     "like_count": 777,
+     "like_count": 776,
      "comments_count": 45,
      "insights": {
-      "views": 56974,
+      "views": 56980,
       "reach": 40881,
-      "likes": 777,
+      "likes": 776,
       "comments": 45,
       "shares": 566,
       "saved": 51,
-      "total_interactions": 1473,
+      "total_interactions": 1472,
       "ig_reels_avg_watch_time": 31763,
-      "ig_reels_video_view_total_time": 1380548017,
+      "ig_reels_video_view_total_time": 1380678063,
       "reels_skip_rate": 25.5
      }
     },
@@ -3148,20 +3148,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeYeCxgtZvD/",
      "posted_at": "2026-10-12T05:22:07+0000",
-     "age_h": 1545.0,
+     "age_h": 1563.4,
      "caption": "Necha soniya chidadingiz?",
-     "like_count": 1086,
+     "like_count": 1085,
      "comments_count": 783,
      "insights": {
-      "views": 157403,
+      "views": 157430,
       "reach": 111562,
-      "likes": 1086,
+      "likes": 1085,
       "comments": 783,
       "shares": 443,
       "saved": 108,
-      "total_interactions": 2517,
+      "total_interactions": 2516,
       "ig_reels_avg_watch_time": 31043,
-      "ig_reels_video_view_total_time": 3680441081,
+      "ig_reels_video_view_total_time": 3681066453,
       "reels_skip_rate": 23.4
      }
     },
@@ -3171,20 +3171,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeXIFtgNhjh/",
      "posted_at": "2026-10-11T16:50:55+0000",
-     "age_h": 1557.5,
+     "age_h": 1575.9,
      "caption": "Doira gʻoyib boʻldimi?",
      "like_count": 1484,
      "comments_count": 168,
      "insights": {
-      "views": 114103,
+      "views": 114108,
       "reach": 86636,
       "likes": 1484,
       "comments": 168,
       "shares": 823,
-      "saved": 146,
-      "total_interactions": 2769,
+      "saved": 145,
+      "total_interactions": 2768,
       "ig_reels_avg_watch_time": 31022,
-      "ig_reels_video_view_total_time": 2762319369,
+      "ig_reels_video_view_total_time": 2762448391,
       "reels_skip_rate": 29.7
      }
     },
@@ -3194,20 +3194,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeW5FAqtHKK/",
      "posted_at": "2026-10-11T14:39:52+0000",
-     "age_h": 1559.7,
+     "age_h": 1578.1,
      "caption": "Kuniga necha marta qisirlatasiz?",
-     "like_count": 2439,
-     "comments_count": 242,
+     "like_count": 2438,
+     "comments_count": 243,
      "insights": {
-      "views": 159550,
+      "views": 159556,
       "reach": 127245,
-      "likes": 2439,
-      "comments": 242,
+      "likes": 2438,
+      "comments": 243,
       "shares": 2005,
       "saved": 316,
       "total_interactions": 5174,
-      "ig_reels_avg_watch_time": 36118,
-      "ig_reels_video_view_total_time": 4718467376,
+      "ig_reels_avg_watch_time": 36119,
+      "ig_reels_video_view_total_time": 4718706657,
       "reels_skip_rate": 21.9
      }
     },
@@ -3217,20 +3217,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeWcNELtWLB/",
      "posted_at": "2026-10-11T10:27:50+0000",
-     "age_h": 1563.9,
+     "age_h": 1582.3,
      "caption": "Necha marta esnadingiz?",
-     "like_count": 16479,
-     "comments_count": 4645,
+     "like_count": 16471,
+     "comments_count": 4644,
      "insights": {
-      "views": 923889,
+      "views": 923939,
       "reach": 701138,
-      "likes": 16479,
-      "comments": 4645,
+      "likes": 16471,
+      "comments": 4644,
       "shares": 32374,
-      "saved": 1258,
-      "total_interactions": 55799,
+      "saved": 1257,
+      "total_interactions": 55789,
       "ig_reels_avg_watch_time": 34713,
-      "ig_reels_video_view_total_time": 24827929633,
+      "ig_reels_video_view_total_time": 24829351198,
       "reels_skip_rate": 31.1
      }
     },
@@ -3240,20 +3240,20 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeV8uIPtNer/",
      "posted_at": "2026-10-11T05:52:58+0000",
-     "age_h": 1568.5,
+     "age_h": 1586.9,
      "caption": "Protein tabiiymi?",
-     "like_count": 5069,
+     "like_count": 5067,
      "comments_count": 68,
      "insights": {
-      "views": 155883,
+      "views": 155904,
       "reach": 121098,
-      "likes": 5069,
+      "likes": 5067,
       "comments": 68,
       "shares": 3506,
       "saved": 745,
-      "total_interactions": 9675,
+      "total_interactions": 9673,
       "ig_reels_avg_watch_time": 32242,
-      "ig_reels_video_view_total_time": 4033226087,
+      "ig_reels_video_view_total_time": 4033868512,
       "reels_skip_rate": 24.4
      }
     },
@@ -3263,12 +3263,12 @@
      "type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DeUiwEIN5hR/",
      "posted_at": "2026-10-10T16:49:35+0000",
-     "age_h": 1581.6,
+     "age_h": 1600.0,
      "caption": "Qimmat dori tezroq yordam beradimi? 💊",
      "like_count": 1065,
      "comments_count": 16,
      "insights": {
-      "views": 51446,
+      "views": 51451,
       "reach": 38480,
       "likes": 1065,
       "comments": 16,
@@ -3276,7 +3276,7 @@
       "saved": 114,
       "total_interactions": 1896,
       "ig_reels_avg_watch_time": 45797,
-      "ig_reels_video_view_total_time": 1842447841,
+      "ig_reels_video_view_total_time": 1842597591,
       "reels_skip_rate": 24.5
      }
     }
